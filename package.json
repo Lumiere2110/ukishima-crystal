@@ -1,7 +1,7 @@
 {
   "name": "ukishima-crystal",
   "productName": "浮島クリスタル",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "夜空の浮島でクリスタルを集める3Dアクションゲーム",
   "main": "main.js",
   "author": "Lumiere2110",
